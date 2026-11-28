@@ -1,0 +1,14 @@
+{
+  "name": "tele-agent",
+  "version": "1.0.0",
+  "description": "Personal Telegram AI Agent Orchestrator (Multi-Model, CLI Subagents, Voice Notes, Mac Control)",
+  "type": "module",
+  "main": "src/index.mjs",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node src/test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
